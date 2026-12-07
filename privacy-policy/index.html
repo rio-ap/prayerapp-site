@@ -135,7 +135,7 @@ footer .links{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
         <h1>Kebijakan Privasi</h1>
         <p class="meta">
         <strong>Terakhir diperbarui:</strong> 22 November 2026<br>
-        <strong>Aplikasi:</strong> Prayer Alarm (<code>com.trazire.prayerapp</code>), versi 1.0<br>
+        <strong>Aplikasi:</strong> Prayer Alarm (<code>com.trazire.prayerapp</code>), versi 1.3.0<br>
         <strong>Pengembang:</strong> Trazire Gamedev Team
         </p>
       </section>
@@ -180,7 +180,7 @@ izin lokasi (lihat bagian 4c).</p>
 <tr>
 <td><strong>Jadwal shalat bulanan</strong> (waktu shalat, tanggal, sumber)</td>
 <td>Setelah jadwal berhasil diambil</td>
-<td>Ya — berkas cache di penyimpanan internal aplikasi, kedaluwarsa setelah 7 hari</td>
+<td>Ya — berkas cache di penyimpanan internal aplikasi, kedaluwarsa setelah 1 hari</td>
 </tr>
 <tr>
 <td><strong>Pengaturan aplikasi</strong> (waktu shalat yang aktif, pengingat, nada alarm, tema)</td>
@@ -208,6 +208,10 @@ kamera, riwayat penelusuran, atau data kesehatan. Aplikasi tidak membaca ID ikla
 <li><strong>Alarm presisi (<code>SCHEDULE_EXACT_ALARM</code>)</strong> dipakai agar alarm berbunyi tepat waktu. Tanpa
   izin ini alarm tetap berbunyi, tetapi dapat terlambat hingga 10 menit; aplikasi menjelaskan
   hal ini sebelum membuka layar pengaturan sistem.</li>
+<li><strong>Alarm layar penuh (<code>USE_FULL_SCREEN_INTENT</code>)</strong> dipakai agar alarm shalat dapat
+  menampilkan halaman alarm di atas layar kunci saat berbunyi. Halaman itu dimatikan dengan satu tekan
+  tombol power atau geser ke atas. Izin ini tidak membaca atau mengirim data apa pun; bila tidak
+  diberikan, alarm tetap berbunyi sebagai notifikasi.</li>
 <li><strong><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code></strong>
   dipakai untuk mengambil jadwal, memulihkan alarm setelah perangkat dinyalakan ulang,
   bergetar, dan membunyikan alarm saat layar mati. Tidak satu pun dari izin ini mengumpulkan
@@ -326,7 +330,7 @@ Trazire Gamedev Team</p>
         <h1>Privacy Policy</h1>
         <p class="meta">
         <strong>Last updated:</strong> 22 November 2026<br>
-        <strong>App:</strong> Prayer Alarm (<code>com.trazire.prayerapp</code>), version 1.0<br>
+        <strong>App:</strong> Prayer Alarm (<code>com.trazire.prayerapp</code>), version 1.3.0<br>
         <strong>Developer:</strong> Trazire Gamedev Team
         </p>
       </section>
@@ -366,7 +370,7 @@ Trazire Gamedev Team</p>
 <tr>
 <td><strong>Monthly prayer schedule</strong> (prayer times, dates, source)</td>
 <td>After the schedule is fetched successfully</td>
-<td>Yes — a cache file in the app's internal storage, expiring after 7 days</td>
+<td>Yes — a cache file in the app's internal storage, expiring after 1 day</td>
 </tr>
 <tr>
 <td><strong>App settings</strong> (enabled prayers, reminders, alarm tone, theme)</td>
@@ -383,6 +387,10 @@ Trazire Gamedev Team</p>
 <li><strong>Location (<code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code>)</strong> is requested through the system dialog only when you choose automatic detection (Home) or "Perbarui Lokasi" (Schedule). Declining does not break the app: you can pick a province and city/regency manually, and on that manual path no device position is read. The only thing that still happens is that the city name you pick is sent to the system geocoding service to be turned into coordinates (section 4c); without a geocoding result the app uses the province capital's centre point, stored inside the app.</li>
 <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong> are used to show prayer alarms and reminders. A denial is clearly visible inside the app.</li>
 <li><strong>Exact alarms (<code>SCHEDULE_EXACT_ALARM</code>)</strong> are used so the alarm rings on time. Without this permission the alarm still rings, but may be up to 10 minutes late; the app explains this before opening the system settings screen.</li>
+<li><strong>Full-screen alarm (<code>USE_FULL_SCREEN_INTENT</code>)</strong> lets a prayer alarm show its alarm page
+  over the lock screen while it rings. That page is dismissed with one press of the power button or a
+  swipe up. The permission neither reads nor sends any data; if it is not granted, the alarm still
+  rings as a notification.</li>
 <li><strong><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code></strong> are used to fetch the schedule, restore alarms after a reboot, vibrate, and ring the alarm while the screen is off. None of these permissions collects personal data.</li>
 </ul>
       </section>
